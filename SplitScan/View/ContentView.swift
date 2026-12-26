@@ -43,9 +43,14 @@ struct ContentView: View {
             }
             .navigationTitle("Receipts")
             .toolbar {
-                ScanButton(draft: $draft)
-                Button("Add Manually", systemImage: "plus") {
+                ToolbarItem(placement: .topBarLeading) {
+                    Link("Privacy", destination: URL(string: "https://github.com/Gopal3451/SplitScan/blob/main/PRIVACY.md")!)
+                }
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    ScanButton(draft: $draft)
+                    Button("Add Manually", systemImage: "plus") {
                     draft = Receipt.draft(from: ReceiptParser.parse(lines: []))
+                    }
                 }
             }
             .sheet(item: $draft) { receipt in
