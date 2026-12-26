@@ -1,0 +1,1 @@
+SplitScan does not collect, share or sell any personal data. Receipt photos you select are processed on your device. Receipts and names you enter are stored only on your device. Deleting the app removes this data. Contact: work.gopal428@gmail.com
